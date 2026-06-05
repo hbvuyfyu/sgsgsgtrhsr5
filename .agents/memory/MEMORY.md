@@ -1,0 +1,2 @@
+- [HASN auth patterns](hasn-auth.md) — JWT in localStorage; login/register take body directly (not wrapped in `data:`); import from `@workspace/api-client-react` not sub-paths
+- [HASN admin seed](hasn-admin-seed.md) — admin user seeded via running API + direct DB update; credentials in replit.md Gotchas section
